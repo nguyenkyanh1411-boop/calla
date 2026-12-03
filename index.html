@@ -453,6 +453,8 @@ show("Tất cả");
 <script>
 (function(){
  var GA_ID = 'G-0KG1LT230X';    // Mã đo lường Google Analytics 4, dạng G-XXXXXXX
+ var ADS_ID = 'AW-18600103980'; // Google Ads Calla 176-838-4660
+ var ADS_CD = {bam_goi:'JHWdCOO-rsQdEKygnKVF', bam_zalo:'X6cfCOa-rsQdEKygnKVF'}; // chuyển đổi: bấm gọi, bấm Zalo
  var LOG_URL = '';  // Đường dẫn Apps Script ghi vào Google Sheets "BÁO CÁO LANDING CALLA"
  var ls = window.localStorage, vid = ls.getItem('calla_vid');
  if(!vid){ vid = Math.random().toString(36).slice(2,8) + Date.now().toString(36); ls.setItem('calla_vid', vid); }
@@ -464,11 +466,11 @@ show("Tất cả");
  var dev = /iPhone|iPad/i.test(navigator.userAgent) ? 'iphone' : /Android/i.test(navigator.userAgent) ? 'android' : 'may_tinh';
  var t0 = Date.now();
  if(GA_ID){ var g = document.createElement('script'); g.async = 1; g.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID; document.head.appendChild(g);
-   window.dataLayer = window.dataLayer || []; window.gtag = function(){ dataLayer.push(arguments); }; gtag('js', new Date()); gtag('config', GA_ID); }
+   window.dataLayer = window.dataLayer || []; window.gtag = function(){ dataLayer.push(arguments); }; gtag('js', new Date()); gtag('config', GA_ID); gtag('config', ADS_ID); }
  function send(ev, detail){
    var d = {t:new Date().toISOString(), vid:vid, visits:visits, ev:ev, detail:detail||'', src:src, camp:camp, dev:dev, ref:refHost, sec:Math.round((Date.now()-t0)/1000)};
    if(LOG_URL){ try{ navigator.sendBeacon ? navigator.sendBeacon(LOG_URL, JSON.stringify(d)) : fetch(LOG_URL,{method:'POST',mode:'no-cors',body:JSON.stringify(d)}); }catch(e){} }
-   if(GA_ID && window.gtag){ gtag('event', ev, {vi_tri:detail, nguon:src}); }
+   if(GA_ID && window.gtag){ gtag('event', ev, {vi_tri:detail, nguon:src}); if(ADS_CD[ev]) gtag('event', 'conversion', {send_to: ADS_ID + '/' + ADS_CD[ev]}); }
  }
  function where(el){ var s = el.closest('section,header,nav,.fab,.gal,.lb'); if(!s) return 'khac';
    if(s.classList.contains('fab')) return 'nut_noi'; if(s.classList.contains('bar')) return 'thanh_duoi'; if(s.classList.contains('top')) return 'dau_trang';
