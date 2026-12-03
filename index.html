@@ -466,7 +466,7 @@ show("Tất cả");
  var dev = /iPhone|iPad/i.test(navigator.userAgent) ? 'iphone' : /Android/i.test(navigator.userAgent) ? 'android' : 'may_tinh';
  var t0 = Date.now();
  if(GA_ID){ var g = document.createElement('script'); g.async = 1; g.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID; document.head.appendChild(g);
-   window.dataLayer = window.dataLayer || []; window.gtag = function(){ dataLayer.push(arguments); }; gtag('js', new Date()); gtag('config', GA_ID); gtag('config', ADS_ID); }
+   window.dataLayer = window.dataLayer || []; window.gtag = function(){ dataLayer.push(arguments); }; gtag('js', new Date()); gtag('config', GA_ID); gtag('config', ADS_ID, {allow_ad_personalization_signals:false}); }
  function send(ev, detail){
    var d = {t:new Date().toISOString(), vid:vid, visits:visits, ev:ev, detail:detail||'', src:src, camp:camp, dev:dev, ref:refHost, sec:Math.round((Date.now()-t0)/1000)};
    if(LOG_URL){ try{ navigator.sendBeacon ? navigator.sendBeacon(LOG_URL, JSON.stringify(d)) : fetch(LOG_URL,{method:'POST',mode:'no-cors',body:JSON.stringify(d)}); }catch(e){} }
