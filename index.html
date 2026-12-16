@@ -118,7 +118,7 @@ section{padding:64px 0}
 @media (max-width:820px){.party .wrap{grid-template-columns:minmax(0,1fr)}.perks{grid-template-columns:minmax(0,1fr)}.clock div{min-width:64px}.clock b{font-size:28px}}
 
 /* video */
-.vids{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px}
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
 .vids video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:#000}
 .vids p{font-weight:700;margin-top:10px;color:var(--den);font-size:16px}
 
@@ -167,7 +167,7 @@ footer{background:var(--den);color:#b9b3a3;text-align:center;padding:26px 20px;f
  .top-tel{padding:8px 12px;font-size:14px}
  .brand small{font-size:10px}
  .pain,.types,.vids,.steps,.why-grid{grid-template-columns:1fr}
- .vids{grid-template-columns:repeat(4,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+ .vids{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
  .vids>div{scroll-snap-align:start}
  section{padding:48px 0}
  .top-tel span{display:none}
@@ -231,6 +231,21 @@ footer{background:#10163a}
 .party .cta-row .btn{min-width:min(100%,300px)}
 .hero-cap{background:rgba(16,22,58,.85);color:#ffcea2;font-size:13px;font-weight:600;padding:8px 12px;text-align:center}
 .lb{flex-direction:column;gap:16px}.lb-call{position:relative;z-index:2}
+
+.top-gt{color:var(--nga);text-decoration:none;font-weight:700;font-size:14px;border:1px solid rgba(255,206,162,.55);border-radius:999px;padding:7px 14px;white-space:nowrap;margin-left:auto}
+.top-gt:hover{background:rgba(255,206,162,.15)}
+.hv{background:linear-gradient(180deg,#232a4d,#2c3561);color:var(--nga);padding:22px 0 26px}
+.hv .wrap{display:flex;gap:28px;align-items:center;justify-content:center}
+.hv-vid{position:relative;flex:none;width:min(300px,62vw);border-radius:18px;overflow:hidden;border:2px solid rgba(255,206,162,.6);box-shadow:0 20px 50px rgba(0,0,0,.45);background:#000}
+.hv-vid video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover}
+.hv-snd{position:absolute;left:50%;bottom:58px;transform:translateX(-50%);background:rgba(0,0,0,.7);color:#fff;border:0;border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
+.hv-txt{max-width:420px}
+.hv-txt .tag{color:var(--vang2);font-weight:700;letter-spacing:.12em;font-size:13px;text-transform:uppercase}
+.hv-txt h2{color:var(--nga);font-size:clamp(24px,3.6vw,36px);line-height:1.2;margin:8px 0 10px}
+.hv-txt p{opacity:.85;margin-bottom:16px}
+.hv-txt .btn{margin-bottom:10px}
+@media (max-width:820px){.hv .wrap{flex-direction:column;gap:14px;text-align:center}.hv-txt p{display:none}.hv-txt h2{font-size:22px;margin:4px 0 10px}}
+@media (max-width:480px){.top-gt{padding:6px 10px;font-size:12px}.top .brand small{display:none}.top .brand b{font-size:16px;white-space:nowrap}.top .brand img{width:32px;height:32px}.top .wrap{gap:8px}.top .top-tel{display:none!important}.hv-vid{width:56vw}}
 </style>
 </head>
 <body>
@@ -243,9 +258,30 @@ footer{background:#10163a}
 <header class="top">
  <div class="wrap">
   <a class="brand" href="#"><img src="img/logo.png" alt="Logo Calla Clinic"><div><b>Calla Clinic</b><small>Chuyên gia về da</small></div></a>
+  <a class="top-gt" href="gioi-thieu/">Giới thiệu Calla</a>
   <a class="top-tel" href="tel:0918478998"><span>Ms Trang · </span>0918.478.998</a>
  </div>
 </header>
+
+<section class="hv" id="video-moi">
+ <div class="wrap">
+  <div class="hv-vid">
+   <video id="hvv" src="video/v4.mp4" poster="img/v4.jpg" autoplay muted loop playsinline preload="metadata"></video>
+   <button class="hv-snd" id="hvs" type="button">🔊 Bấm để nghe Trang nói</button>
+  </div>
+  <div class="hv-txt">
+   <span class="tag">✦ Video mới từ Calla</span>
+   <h2>Ưu đãi 1.599K đón Tết<br>Căng bóng – sáng da</h2>
+   <p>Trang chia sẻ trực tiếp tại Calla: làm đẹp 14 ngày trước Tết, da sáng đều màu, kèm trọn bộ mỹ phẩm Dermahakii mang về.</p>
+   <a class="btn btn-gold pulse" href="tel:0918478998"><svg class="ico"><use href="#phone"/></svg><span>GỌI ĐẶT LỊCH NGAY<small>Ms Trang 0918.478.998</small></span></a>
+   <a class="btn btn-line" href="gioi-thieu/"><span>Calla Clinic là ai?<small>Xem giới thiệu &amp; hỏi đáp</small></span></a>
+  </div>
+ </div>
+</section>
+<script>
+(function(){var v=document.getElementById('hvv'),b=document.getElementById('hvs');
+ b.onclick=function(){v.muted=false;v.loop=false;v.currentTime=0;v.controls=true;v.play();b.style.display='none'};})();
+</script>
 
 <section class="party" id="dai-tiec">
  <div class="wrap">
@@ -377,7 +413,6 @@ show("Tất cả");
    <div><video src="video/v1.mp4" poster="img/v1.jpg" controls playsinline preload="none"></video><p>6 thói quen giúp hạn chế nám quay lại</p></div>
    <div><video src="video/v2.mp4" poster="img/v2.jpg" controls playsinline preload="none"></video><p>Nám mờ rồi, ngưng kem ức chế được chưa?</p></div>
    <div><video src="video/v3.mp4" poster="img/v3.jpg" controls playsinline preload="none"></video><p>Nám trên nền da mỏng yếu</p></div>
-   <div><video src="video/v4.mp4" poster="img/v4.jpg" controls playsinline preload="none"></video><p>Ưu đãi 1.599K đón Tết – căng bóng, sáng da</p></div>
   </div>
  </div>
 </section>
