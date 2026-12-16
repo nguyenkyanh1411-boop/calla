@@ -409,6 +409,19 @@ html{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
 .hv-deal li::before{content:"✓";position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;background:#c9a35b;color:#fff;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}
 @media (max-width:820px){.hv-deal{margin:20px auto 16px;max-width:min(380px,calc(100vw - 32px));box-sizing:border-box}.hv-price{justify-content:center}.hv-deal li{font-size:15px}}
 @media(min-width:481px) and (max-width:600px){header .brand small{display:none}header .brand b{font-size:16px;white-space:nowrap}header .brand img{width:32px;height:32px}.top .top-tel{display:none!important}}
+/* khách tự đăng Facebook */
+.fbk{background:#fffaf3;padding:56px 0}
+.fbk .tag{color:var(--vang)!important;font-weight:700;letter-spacing:.12em;font-size:13px;text-transform:uppercase}
+.fbk h2{font-family:"Playfair Display",Georgia,serif;color:var(--den);font-size:clamp(26px,3.6vw,38px);line-height:1.15;margin:8px 0 8px}
+.fbk-sub{color:#6d5a45;max-width:640px;margin-bottom:18px}
+.fbk-row{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px;-webkit-overflow-scrolling:touch}
+.fbk-card{flex:0 0 min(300px,78vw);scroll-snap-align:start;background:#fff;border:1px solid rgba(169,122,38,.3);border-radius:18px;overflow:hidden;box-shadow:0 12px 28px rgba(120,84,30,.14);margin:0}
+.fbk-card img{display:block;width:100%;height:auto;aspect-ratio:600/461;object-fit:cover}
+.fbk-card figcaption{padding:12px 14px 14px;display:flex;flex-direction:column;gap:3px}
+.fbk-card b{color:#2b2118;font-size:16px}
+.fbk-card span{display:flex;align-items:center;gap:6px;color:#6d5a45;font-size:13px}
+.fbk-card svg{width:16px;height:16px;flex:none}
+.fbk-more{display:inline-block;margin-top:8px;font-weight:700;color:#8a6a2f;text-decoration:none;border-bottom:2px solid #c9a35b}
 /* nền 3D chìm toàn trang (js/nen3d-trang.js) */
 #nen3d-trang{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:0;opacity:0;transition:opacity .8s}
 #nen3d-trang.on{opacity:.55}
@@ -546,6 +559,27 @@ section>*:not(canvas),main,footer{position:relative;z-index:1}
 </section>
 
 <!--BLOG-START-->
+<section class="fbk" id="khach-facebook">
+ <div class="wrap" style="display:block">
+  <span class="tag">✦ Khách thật · Facebook</span>
+  <h2>10 chị khách tự đăng Facebook, gắn thẻ Ms Trang</h2>
+  <p class="fbk-sub">Nhận quà triệt lông nách kèm bảo hành 5 năm, các chị ghé Calla chụp ảnh và tự chia sẻ trên trang cá nhân. Vuốt ngang để xem.</p>
+  <div class="fbk-row">
+   <figure class="fbk-card"><img src="img/fbkh/01-thuy-trang.jpg" alt="Chị Thuy Trang chụp cùng Ms Trang tại Calla Clinic" loading="lazy" width="600" height="461"><figcaption><b>Thuy Trang</b><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Đăng trên Facebook · 10/12/2026</span></figcaption></figure>
+   <figure class="fbk-card"><img src="img/fbkh/02-tran-anh-dao.jpg" alt="Chị Tran Anh Đào chụp cùng Ms Trang tại Calla Clinic" loading="lazy" width="600" height="461"><figcaption><b>Tran Anh Đào</b><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Đăng trên Facebook · 09/12/2026</span></figcaption></figure>
+   <figure class="fbk-card"><img src="img/fbkh/03-tra-nguyen.jpg" alt="Chị Tra Nguyen chụp cùng Ms Trang tại Calla Clinic" loading="lazy" width="600" height="461"><figcaption><b>Tra Nguyen</b><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Đăng trên Facebook · 06/12/2026</span></figcaption></figure>
+   <figure class="fbk-card"><img src="img/fbkh/04-kim-duyen.jpg" alt="Chị Kim Duyên chụp cùng Ms Trang tại Calla Clinic" loading="lazy" width="600" height="461"><figcaption><b>Kim Duyên</b><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Đăng trên Facebook · 01/12/2026</span></figcaption></figure>
+   <figure class="fbk-card"><img src="img/fbkh/05-la-laa.jpg" alt="Chị La Laa chụp cùng Ms Trang tại Calla Clinic" loading="lazy" width="600" height="461"><figcaption><b>La Laa</b><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Đăng trên Facebook · 12/10/2026</span></figcaption></figure>
+   <figure class="fbk-card"><img src="img/fbkh/06-ngoc-san.jpg" alt="Chị Ngọc San chụp cùng Ms Trang tại Calla Clinic" loading="lazy" width="600" height="461"><figcaption><b>Ngọc San</b><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Đăng trên Facebook · 23/09/2026</span></figcaption></figure>
+   <figure class="fbk-card"><img src="img/fbkh/07-ai-pt.jpg" alt="Chị Ai PT chụp cùng Ms Trang tại Calla Clinic" loading="lazy" width="600" height="461"><figcaption><b>Ai PT</b><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Đăng trên Facebook · 21/09/2026</span></figcaption></figure>
+   <figure class="fbk-card"><img src="img/fbkh/08-mon-le.jpg" alt="Chị Mon Lê chụp cùng Ms Trang tại Calla Clinic" loading="lazy" width="600" height="461"><figcaption><b>Mon Lê</b><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Đăng trên Facebook · 20/09/2026</span></figcaption></figure>
+   <figure class="fbk-card"><img src="img/fbkh/09-nhu-nguyet-vo.jpg" alt="Chị Nhu Nguyet Vo chụp cùng Ms Trang tại Calla Clinic" loading="lazy" width="600" height="461"><figcaption><b>Nhu Nguyet Vo</b><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Đăng trên Facebook · 10/08/2026</span></figcaption></figure>
+   <figure class="fbk-card"><img src="img/fbkh/10-hellen-nguyen.jpg" alt="Chị Hellen Nguyễn chụp cùng Ms Trang tại Calla Clinic" loading="lazy" width="600" height="461"><figcaption><b>Hellen Nguyễn</b><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Đăng trên Facebook · 09/08/2026</span></figcaption></figure>
+  </div>
+  <a class="fbk-more" href="blog/tang-triet-long-nach-bao-hanh-5-nam.html">Xem lời các chị kể trong Blog →</a>
+ </div>
+</section>
+
 <section class="bl-home" id="blog">
  <div class="wrap" style="display:block">
   <span class="kick">✦ Nhật ký Calla</span>
