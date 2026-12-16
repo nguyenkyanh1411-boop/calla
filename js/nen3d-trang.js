@@ -6,9 +6,12 @@
 var cv=document.createElement('canvas');cv.id='nen3d-trang';cv.setAttribute('aria-hidden','true');document.body.appendChild(cv);
 var hero=document.getElementById('video-moi')||document.querySelector('[data-nen3d]');
 
-function need(cb){if(window.THREE)return cb();var n=0,t=setInterval(function(){if(window.THREE){clearInterval(t);cb()}else if(++n>40){clearInterval(t);var s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';s.onload=cb;document.head.appendChild(s)}},250)}
+function need(cb){if(window.THREE)return cb();
+ var ex=document.querySelector('script[src*="three.min.js"]');
+ if(ex){var n=0,t=setInterval(function(){if(window.THREE){clearInterval(t);cb()}else if(++n>40)clearInterval(t)},150);return}
+ var s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';s.onload=cb;document.head.appendChild(s)}
 function start(){need(function(){try{run()}catch(e){cv.style.display='none'}})}
-if(document.readyState==='complete')setTimeout(start,600);else addEventListener('load',function(){setTimeout(start,600)});
+if(document.readyState==='complete')setTimeout(start,900);else addEventListener('load',function(){setTimeout(start,900)});
 
 function calla(T,mat,mobile){
  var U=mobile?36:56,V=mobile?26:40,pos=[],idx=[],i,j,u,v;
