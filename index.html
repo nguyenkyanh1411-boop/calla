@@ -305,6 +305,15 @@ footer{background:#10163a}
 .bl-home h3{font-size:18px;line-height:1.35;color:#10163a!important}.bl-home .in p{font-size:15px;color:#3c4043!important;line-height:1.5}
 .bl-all{display:inline-block;margin-top:18px;color:#ffcea2;font-weight:800;text-decoration:none}
 @media (max-width:820px){.bl-home .bl-grid{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.bl-home .bl-card{scroll-snap-align:start}}
+
+/*CPH*/.cph{position:relative;aspect-ratio:4/3;overflow:hidden;margin:-22px -22px 16px;border-bottom:2px solid rgba(246,157,111,.75);background:#2a3360}
+.types .cph{margin:-24px -24px 16px}.cph.sad{aspect-ratio:4/3.4}.cph.sad img{filter:saturate(.6) contrast(1.05)}
+.cph img{width:100%;height:100%;object-fit:cover;display:block}
+.cph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 58%,rgba(16,22,58,.55));pointer-events:none}
+.cph i{position:absolute;left:12px;bottom:9px;z-index:2;font-style:normal;font-size:11px;font-weight:700;color:#ffe4c4;letter-spacing:.07em;text-transform:uppercase}
+.why-grid div,.types article{overflow:hidden}.steps li{overflow:hidden}
+.pain div.cph,.perks div.cph,.why-grid div.cph{padding:0!important;border:0!important;border-bottom:2px solid rgba(246,157,111,.75)!important;border-radius:0!important;background:#2a3360!important;box-shadow:none!important}
+.steps li::before{position:absolute;top:10px;left:14px;z-index:3;color:#fff!important;text-shadow:0 2px 8px rgba(0,0,0,.45);margin:0}
 </style>
 </head>
 <body>
@@ -443,10 +452,10 @@ footer{background:#10163a}
   <span class="eyebrow">Đặc quyền Đại Tiệc Thanh Xuân</span>
   <h2>Đặc quyền tháng 12 tại Calla</h2>
   <div class="perks">
-   <div><em>01</em><b>Soi da, tư vấn 1 kèm 1</b>Trang xem kỹ dạng nám và lên lộ trình riêng cho chị, báo rõ chi phí trước khi làm.</div>
-   <div><em>02</em><b>Quà tặng khi đến Calla</b>Mỗi chị đến Calla trong tháng 12 đều nhận quà, kèm quà chăm sóc tại nhà theo gói liệu trình.</div>
-   <div><em>03</em><b>Giấy cam kết hoàn tiền</b>Hoàn tiền nếu dịch vụ không đạt như đã cam kết, kèm điều kiện ghi rõ. Trang giải thích từng điều trước khi chị quyết định.</div>
-   <div><em>04</em><b>Đồng hành sau liệu trình</b>Nhắc lịch, hướng dẫn chống nắng và dưỡng da để giữ kết quả lâu hơn.</div>
+   <div><div class="cph"><img src="img/mh/soi-da-a.jpg" alt="Tại Calla" loading="lazy"><i>Tại Calla</i></div><em>01</em><b>Soi da, tư vấn 1 kèm 1</b>Trang xem kỹ dạng nám và lên lộ trình riêng cho chị, báo rõ chi phí trước khi làm.</div>
+   <div><div class="cph"><img src="img/mh/qua-tang.jpg" alt="Tại Calla" loading="lazy" style="object-position:50% 35%"><i>Tại Calla</i></div><em>02</em><b>Quà tặng khi đến Calla</b>Mỗi chị đến Calla trong tháng 12 đều nhận quà, kèm quà chăm sóc tại nhà theo gói liệu trình.</div>
+   <div><div class="cph"><img src="img/mh/cam-ket.jpg" alt="Tại Calla" loading="lazy"><i>Tại Calla</i></div><em>03</em><b>Giấy cam kết hoàn tiền</b>Hoàn tiền nếu dịch vụ không đạt như đã cam kết, kèm điều kiện ghi rõ. Trang giải thích từng điều trước khi chị quyết định.</div>
+   <div><div class="cph"><img src="img/mh/dong-hanh.jpg" alt="Tại Calla" loading="lazy"><i>Tại Calla</i></div><em>04</em><b>Đồng hành sau liệu trình</b>Nhắc lịch, hướng dẫn chống nắng và dưỡng da để giữ kết quả lâu hơn.</div>
   </div>
   <p class="note">Mỗi ngày Calla nhận 20 suất triệt lông nách miễn phí, có giấy bảo hành 5 năm (giá trị 2.500.000đ), kèm soi da miễn phí, áp dụng đến hết 31/12. Calla dùng máy triệt nhập chính hãng từ Hàn Quốc, giá trị 150.000.000đ. Chi tiết từng dịch vụ, Trang tư vấn trực tiếp khi chị gọi hoặc ghé Calla.</p>
  </div>
@@ -454,14 +463,14 @@ footer{background:#10163a}
 
 
 
-<section>
+<section id="hieu-chi">
  <div class="wrap">
   <span class="eyebrow">Trang hiểu chị</span>
   <h2>Có phải chị đang như vậy?</h2>
   <div class="pain">
-   <div><b>Soi gương là thấy mảng nâu</b>Nám lan dần hai bên gò má, trang điểm dày mấy cũng không che hết.</div>
-   <div><b>Đã thử nhiều nơi, nhiều loại kem</b>Mờ được một thời gian rồi lại đậm hơn, tiền mất mà da thì mỏng yếu đi.</div>
-   <div><b>Ngại đi đâu cũng bị hỏi</b>Mất tự tin khi gặp bạn bè, khi chụp ảnh, và cả khi ở cạnh người thương.</div>
+   <div><div class="cph sad"><img src="img/mh/mang-nau.jpg" alt="Ảnh khách thật · trước" loading="lazy"><i>Ảnh khách thật · trước</i></div><b>Soi gương là thấy mảng nâu</b>Nám lan dần hai bên gò má, trang điểm dày mấy cũng không che hết.</div>
+   <div><div class="cph sad"><img src="img/mh/kem-hu-da.jpg" alt="Ảnh khách thật · trước" loading="lazy" style="object-position:60% 55%"><i>Ảnh khách thật · trước</i></div><b>Đã thử nhiều nơi, nhiều loại kem</b>Mờ được một thời gian rồi lại đậm hơn, tiền mất mà da thì mỏng yếu đi.</div>
+   <div><div class="cph sad"><img src="img/mh/bi-hoi.jpg" alt="Ảnh khách thật · trước" loading="lazy" style="object-position:50% 48%"><i>Ảnh khách thật · trước</i></div><b>Ngại đi đâu cũng bị hỏi</b>Mất tự tin khi gặp bạn bè, khi chụp ảnh, và cả khi ở cạnh người thương.</div>
   </div>
  </div>
 </section>
@@ -472,9 +481,9 @@ footer{background:#10163a}
   <h2>Ba dạng nám thường gặp</h2>
   <p class="lead">Mỗi dạng cần một cách chăm sóc riêng. Vì vậy Trang luôn soi da trước, không áp một gói chung cho mọi người.</p>
   <div class="types">
-   <article><h3>Nám nội sinh</h3><p>Liên quan nội tiết, tuổi tác, sinh nở. Hay xuất hiện thành mảng đối xứng hai bên má.</p></article>
-   <article><h3>Nám ngoại sinh</h3><p>Do nắng, ánh sáng, dùng mỹ phẩm không phù hợp. Thường ở lớp nông, màu nâu nhạt.</p></article>
-   <article><h3>Nám chân sâu</h3><p>Sắc tố nằm sâu, màu đậm, dễ quay lại. Cần lộ trình kiên trì và chăm sóc tại nhà đúng cách.</p></article>
+   <article><div class="cph"><img src="img/mh/nam-noi-sinh.jpg" alt="Khách thật tại Calla" loading="lazy"><i>Khách thật tại Calla</i></div><h3>Nám nội sinh</h3><p>Liên quan nội tiết, tuổi tác, sinh nở. Hay xuất hiện thành mảng đối xứng hai bên má.</p></article>
+   <article><div class="cph"><img src="img/mh/nam-ngoai-sinh.jpg" alt="Khách thật tại Calla" loading="lazy"><i>Khách thật tại Calla</i></div><h3>Nám ngoại sinh</h3><p>Do nắng, ánh sáng, dùng mỹ phẩm không phù hợp. Thường ở lớp nông, màu nâu nhạt.</p></article>
+   <article><div class="cph"><img src="img/mh/nam-chan-sau.jpg" alt="Khách thật tại Calla" loading="lazy"><i>Khách thật tại Calla</i></div><h3>Nám chân sâu</h3><p>Sắc tố nằm sâu, màu đậm, dễ quay lại. Cần lộ trình kiên trì và chăm sóc tại nhà đúng cách.</p></article>
   </div>
  </div>
 </section>
@@ -536,10 +545,10 @@ show("Tất cả");
   <span class="eyebrow">Vì sao chị em chọn Calla</span>
   <h2>Làm kỹ hơn, từ tốn hơn</h2>
   <div class="why-grid">
-   <div><b>Soi da trước, lộ trình riêng</b>Trang xem tình trạng da của chị rồi mới tư vấn. Chị cần gì Trang nói đó, không bán thứ chị không cần.</div>
-   <div><b>Quy trình nhiều bước</b>Mỗi buổi chăm sóc làm lâu và kỹ hơn, vì chị đã giao làn da và khuôn mặt cho Calla.</div>
-   <div><b>Giấy cam kết rõ ràng</b>Calla có giấy cam kết hoàn tiền nếu dịch vụ không đạt như đã cam kết, kèm điều kiện ghi rõ. Trang giải thích kỹ trước khi chị quyết định.</div>
-   <div><b>Đồng hành cả khi ở nhà</b>Calla nhắc lịch, hỏi han và hướng dẫn chị chăm da tại nhà để giữ kết quả lâu hơn.</div>
+   <div><div class="cph"><img src="img/mh/soi-da-b.jpg" alt="Tại Calla" loading="lazy" style="object-position:60% 40%"><i>Tại Calla</i></div><b>Soi da trước, lộ trình riêng</b>Trang xem tình trạng da của chị rồi mới tư vấn. Chị cần gì Trang nói đó, không bán thứ chị không cần.</div>
+   <div><div class="cph"><img src="img/mh/nhieu-buoc.jpg" alt="Tại Calla" loading="lazy"><i>Tại Calla</i></div><b>Quy trình nhiều bước</b>Mỗi buổi chăm sóc làm lâu và kỹ hơn, vì chị đã giao làn da và khuôn mặt cho Calla.</div>
+   <div><div class="cph"><img src="img/mh/cam-ket.jpg" alt="Tại Calla" loading="lazy"><i>Tại Calla</i></div><b>Giấy cam kết rõ ràng</b>Calla có giấy cam kết hoàn tiền nếu dịch vụ không đạt như đã cam kết, kèm điều kiện ghi rõ. Trang giải thích kỹ trước khi chị quyết định.</div>
+   <div><div class="cph"><img src="img/mh/o-nha.jpg" alt="Tại nhà" loading="lazy" style="object-position:50% 40%"><i>Tại nhà</i></div><b>Đồng hành cả khi ở nhà</b>Calla nhắc lịch, hỏi han và hướng dẫn chị chăm da tại nhà để giữ kết quả lâu hơn.</div>
   </div>
   <p class="quote">"Chân thành sẽ chạm tới trái tim. Calla muốn chị em đẹp lên và tự tin hơn mỗi ngày." – Trang</p>
  </div>
@@ -550,10 +559,10 @@ show("Tất cả");
   <span class="eyebrow">Khi chị đến Calla</span>
   <h2>Bốn bước Calla đồng hành cùng chị</h2>
   <ul class="steps">
-   <li><b>Đón tiếp</b><br>Chị được nghe, được hỏi han, không vội vàng.</li>
-   <li><b>Soi da và tư vấn</b><br>Xác định dạng nám, giải thích dễ hiểu, báo rõ chi phí.</li>
-   <li><b>Chăm sóc</b><br>Chăm sóc theo lộ trình, từ tốn và kỹ lưỡng.</li>
-   <li><b>Theo dõi tại nhà</b><br>Nhắc lịch, hướng dẫn dưỡng da và chống nắng.</li>
+   <li><div class="cph"><img src="img/mh/don-tiep.jpg" alt="Tại Calla" loading="lazy" style="object-position:50% 30%"><i>Tại Calla</i></div><b>Đón tiếp</b><br>Chị được nghe, được hỏi han, không vội vàng.</li>
+   <li><div class="cph"><img src="img/mh/soi-da-c.jpg" alt="Tại Calla" loading="lazy"><i>Tại Calla</i></div><b>Soi da và tư vấn</b><br>Xác định dạng nám, giải thích dễ hiểu, báo rõ chi phí.</li>
+   <li><div class="cph"><img src="img/mh/cham-soc.jpg" alt="Tại Calla" loading="lazy"><i>Tại Calla</i></div><b>Chăm sóc</b><br>Chăm sóc theo lộ trình, từ tốn và kỹ lưỡng.</li>
+   <li><div class="cph"><img src="img/mh/theo-doi.jpg" alt="Tại Calla" loading="lazy"><i>Tại Calla</i></div><b>Theo dõi tại nhà</b><br>Nhắc lịch, hướng dẫn dưỡng da và chống nắng.</li>
   </ul>
  </div>
 </section>
