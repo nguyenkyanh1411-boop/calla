@@ -44,7 +44,7 @@ function run(){
  // Vật thể theo chiều dài trang: mỗi vật có vị trí "trên trang" (py, tính bằng màn hình) và độ sâu (sp = tốc độ trôi)
  var O=[];function add(m,side,py,sp,s,spin){m.userData={side:side,py:py,sp:sp,s:s,spin:spin,ph:Math.random()*6.28};O.push(m);S.add(m)}
  // Hoa calla: so le trái/phải, cứ khoảng 1,6 màn hình một bông
- for(i=0;i<(mobile?6:9);i++)add(calla(T,gold,mobile),i%2?1:-1,1.1+i*1.6,1,mobile?.42:.62,0);
+ for(i=0;i<(mobile?6:9);i++)add(calla(T,gold,mobile),i%2?1:-1,1.1+i*1.6,1,mobile?.38:.48,0);
  // Vòng vàng xoay
  var tg=new T.TorusGeometry(1,.06,16,64);
  for(i=0;i<(mobile?4:7);i++)add(new T.Mesh(tg,gold),i%2?-1:1,1.9+i*2.2,.8,mobile?.32:.5,1);
@@ -70,7 +70,7 @@ function run(){
    var edgeX=mobile?.47:.42; // sát mép, chừa phần giữa cho chữ
    var xx=o.side*vw*(o.spin===2?(.3+(o.ph%1)*.18):edgeX);
    m.position.set(xx,(.5-y)*vh+Math.sin(tt*.6+o.ph)*.15,o.spin===2?-1-(o.ph%2):-.5);
-   var k=o.s*vh/4.2*(o.spin===0?1.6:1);m.scale.setScalar(k);
+   var k=o.s*vh/4.2*(o.spin===0?1:1);m.scale.setScalar(k);
    if(o.spin===0){m.rotation.y=.6*Math.sin(tt*.35+o.ph);m.rotation.z=-o.side*.35+Math.sin(tt*.5+o.ph)*.05;}
    else if(o.spin===1){m.rotation.x=tt*.4+o.ph;m.rotation.y=tt*.25;}
    m.visible=y>-.6&&y<1.6});
