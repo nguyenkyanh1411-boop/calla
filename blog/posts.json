@@ -133,7 +133,7 @@
   "slug": "tham-quan-calla-tu-cong-vao-phong",
   "date": "2026-11-18",
   "time": "09:00",
-  "type": "Hằng ngày",
+  "type": "Giới thiệu",
   "title": "Tham quan Calla: từ cổng bước vào từng phòng chăm da",
   "summary": "Đi một vòng Calla Clinic: bậc cỏ xanh ngoài cổng, sảnh đón khách, phòng tư vấn và từng phòng chăm da riêng tư.",
   "body": [
@@ -143,13 +143,14 @@
    "Gọi hoặc nhắn Zalo 0918.478.998 để đặt lịch và được Trang soi da miễn phí. Calla Clinic: 46 Đường B, P. Hiệp Bình, TP. Thủ Đức."
   ],
   "video": "/blog/tham-quan-calla-tu-cong-vao-phong.mp4",
-  "poster": "/blog/tham-quan-calla-tu-cong-vao-phong.jpg"
+  "poster": "/blog/tham-quan-calla-tu-cong-vao-phong.jpg",
+  "pin": 2
  },
  {
   "slug": "duong-den-calla-gui-xe-mien-phi",
   "date": "2026-11-30",
   "time": "09:00",
-  "type": "Hằng ngày",
+  "type": "Giới thiệu",
   "title": "Đường đến Calla: gửi xe miễn phí, lên cầu thang cỏ là tới",
   "summary": "Hướng dẫn tìm đường đến Calla Clinic, 46 Đường B, Hiệp Bình: có chỗ gửi xe miễn phí, mở cửa 9h–20h mỗi ngày.",
   "body": [
@@ -159,6 +160,7 @@
    "Gọi hoặc nhắn Zalo 0918.478.998 để đặt lịch và được Trang soi da miễn phí. Calla Clinic: 46 Đường B, P. Hiệp Bình, TP. Thủ Đức."
   ],
   "video": "/blog/duong-den-calla-gui-xe-mien-phi.mp4",
-  "poster": "/blog/duong-den-calla-gui-xe-mien-phi.jpg"
+  "poster": "/blog/duong-den-calla-gui-xe-mien-phi.jpg",
+  "pin": 1
  }
 ]
