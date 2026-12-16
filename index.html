@@ -409,6 +409,10 @@ html{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1}
 .hv-deal li::before{content:"✓";position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;background:#c9a35b;color:#fff;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}
 @media (max-width:820px){.hv-deal{margin:20px auto 16px;max-width:min(380px,calc(100vw - 32px));box-sizing:border-box}.hv-price{justify-content:center}.hv-deal li{font-size:15px}}
 @media(min-width:481px) and (max-width:600px){header .brand small{display:none}header .brand b{font-size:16px;white-space:nowrap}header .brand img{width:32px;height:32px}.top .top-tel{display:none!important}}
+/* nền 3D chìm toàn trang (js/nen3d-trang.js) */
+#nen3d-trang{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:0;opacity:0;transition:opacity .8s}
+#nen3d-trang.on{opacity:.55}
+section>*:not(canvas),main,footer{position:relative;z-index:1}
 </style>
 </head>
 <body>
@@ -764,5 +768,6 @@ show("Tất cả");
 </script>
 
 <script src="js/nen3d.js" defer></script>
+<script src="/js/nen3d-trang.js" defer></script>
 </body>
 </html>
