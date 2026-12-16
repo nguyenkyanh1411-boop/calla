@@ -1,8 +1,9 @@
 /* Nền 3D đầu trang Calla: hoa calla mạ vàng + ngọc trai + bụi vàng (chọn 16/12/2026).
    Tải three.js SAU khi trang đã hiện xong để không làm chậm web. Lỗi gì thì vẫn còn nền ngà bằng CSS. */
 (function(){
-var hero=document.getElementById('video-moi'),cv=document.getElementById('nen3d'),card=hero&&hero.querySelector('.hv-vid');
-if(!hero||!cv||!card)return;
+// Trang chủ: hoa đứng cạnh video (.hv-vid). Trang khác: khối có data-nen3d, hoa đứng bên phải.
+var hero=document.getElementById('video-moi')||document.querySelector('[data-nen3d]'),cv=document.getElementById('nen3d'),card=hero&&hero.querySelector('.hv-vid');
+if(!hero||!cv)return;
 function start(){var s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';s.onload=init;document.head.appendChild(s)}
 if(document.readyState==='complete')setTimeout(start,300);else addEventListener('load',function(){setTimeout(start,300)});
 
@@ -49,9 +50,10 @@ function run(){
  var vw=1;
  function place(){var W=hero.clientWidth,H=hero.clientHeight;if(!W||!H)return;R.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();
   var vh=2*Math.tan(T.MathUtils.degToRad(cam.fov/2))*cam.position.z;vw=vh*cam.aspect;
-  var hr=hero.getBoundingClientRect(),cr=card.getBoundingClientRect(),cx=((cr.left-hr.left+cr.width/2)/W-.5)*vw,cy=(.5-(cr.top-hr.top+cr.height/2)/H)*vh,ch=cr.height/H*vh,cw=cr.width/W*vw;
-  // Hoa đứng sát mép trái khung video, nghiêng ra ngoài để luôn nhìn thấy
-  var k=ch/4.2;L.scale.setScalar(k);L.position.set(cx-cw*.5-k*.35,cy-ch*.02,-.6);
+  if(card){var hr=hero.getBoundingClientRect(),cr=card.getBoundingClientRect(),cx=((cr.left-hr.left+cr.width/2)/W-.5)*vw,cy=(.5-(cr.top-hr.top+cr.height/2)/H)*vh,ch=cr.height/H*vh,cw=cr.width/W*vw;
+   // Hoa đứng sát mép trái khung video, nghiêng ra ngoài để luôn nhìn thấy
+   var k=ch/4.2;L.scale.setScalar(k);L.position.set(cx-cw*.5-k*.35,cy-ch*.02,-.6);}
+  else{var wide=cam.aspect>1.2,k2=vh*(wide?.2:.13);L.scale.setScalar(k2);L.position.set(vw*(wide?.3:.36),wide?-vh*.04:vh*.12,-.6)}
   if(still)draw(2,0)}
  function draw(t,dt){L.rotation.y=.6*Math.sin(t*.35);L.rotation.z=.28+Math.sin(t*.5)*.04;
   P.forEach(function(m){var o=m.userData;m.position.set(o.x*vw,o.y+Math.sin(t*o.sp+o.ph)*.25,o.z)});
