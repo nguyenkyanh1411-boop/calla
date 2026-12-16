@@ -233,6 +233,8 @@ footer{background:#10163a}
 .lb{flex-direction:column;gap:16px}.lb-call{position:relative;z-index:2}
 
 .top-gt{color:var(--nga);text-decoration:none;font-weight:700;font-size:14px;border:1px solid rgba(255,206,162,.55);border-radius:999px;padding:7px 14px;white-space:nowrap;margin-left:auto}
+.top-gt2{margin-left:0}
+@media (max-width:480px){.hide-s{display:none}}
 .top-gt:hover{background:rgba(255,206,162,.15)}
 .hv{background:linear-gradient(180deg,#232a4d,#2c3561);color:var(--nga);padding:22px 0 26px}
 .hv .wrap{display:flex;gap:28px;align-items:center;justify-content:center}
@@ -290,6 +292,19 @@ footer{background:#10163a}
 .ft-rep{background:#f8f9fa;border-radius:12px;padding:10px 12px;font-size:14px;color:#5f6368;margin-top:12px}
 .ft-link{display:inline-block;margin-top:14px;color:#1a73e8;font-weight:700;text-decoration:none}
 @media (max-width:820px){.ft-card{grid-template-columns:minmax(0,1fr);padding:14px;gap:16px}.ft-txt blockquote{font-size:16px}}
+/*BLOGCSS*/
+.bl-home{padding:52px 0}
+.bl-home .kick{color:#ffcea2;font-weight:700;letter-spacing:.12em;font-size:13px;text-transform:uppercase}
+.bl-home .bl-tag{display:inline-block;color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px}
+.bl-home .bl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.bl-home .bl-card{background:#fff;color:#202124;border-radius:18px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.bl-home .ph{position:relative;aspect-ratio:4/5;background:#000}.bl-home .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.bl-home .play{position:absolute;inset:0;display:grid;place-items:center}.bl-home .play span{width:56px;height:56px;border-radius:50%;background:rgba(0,0,0,.55);display:grid;place-items:center;color:#fff;font-size:22px;padding-left:4px}
+.bl-home .ph .bl-tag{position:absolute;left:12px;top:12px}
+.bl-home .in{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px}.bl-home time{color:#5f6368;font-size:13px}
+.bl-home h3{font-size:18px;line-height:1.35;color:#10163a!important}.bl-home .in p{font-size:15px;color:#3c4043!important;line-height:1.5}
+.bl-all{display:inline-block;margin-top:18px;color:#ffcea2;font-weight:800;text-decoration:none}
+@media (max-width:820px){.bl-home .bl-grid{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.bl-home .bl-card{scroll-snap-align:start}}
 </style>
 </head>
 <body>
@@ -302,7 +317,8 @@ footer{background:#10163a}
 <header class="top">
  <div class="wrap">
   <a class="brand" href="#"><img src="img/logo.png" alt="Logo Calla Clinic"><div><b>Calla Clinic</b><small>Chuyên gia về da</small></div></a>
-  <a class="top-gt" href="gioi-thieu/">Giới thiệu Calla</a>
+  <a class="top-gt" href="blog/">Blog</a>
+  <a class="top-gt top-gt2" href="gioi-thieu/">Giới thiệu<span class="hide-s"> Calla</span></a>
   <a class="top-tel" href="tel:0918478998"><span>Ms Trang · </span>0918.478.998</a>
  </div>
 </header>
@@ -409,6 +425,18 @@ footer{background:#10163a}
   <p class="rv-note">Kết quả tuỳ cơ địa mỗi người.</p>
  </div>
 </section>
+
+<!--BLOG-START-->
+<section class="bl-home" id="blog">
+ <div class="wrap" style="display:block">
+  <span class="kick">✦ Nhật ký Calla</span>
+  <h2 style="color:#fff">Blog hằng ngày tại Calla</h2>
+  <p style="color:rgba(255,255,255,.78);margin-bottom:20px">Khách thật, phỏng vấn khách và chuyện mỗi ngày ở Calla.</p>
+  <div class="bl-grid"><a class="bl-card" href="blog/mot-ngay-gan-tet-18-khach.html" data-type="Hằng ngày"><div class="ph"><img src="/img/v4.jpg" alt="Một ngày gần Tết ở Calla: 18 khách đến tư vấn" loading="lazy"><div class="play"><span>▶</span></div><span class="bl-tag" style="background:#5b7cfa">Hằng ngày</span></div><div class="in"><time datetime="2026-12-09">Thứ Tư, 09/12/2026 · 15:30</time><h3>Một ngày gần Tết ở Calla: 18 khách đến tư vấn</h3><p>Gần Tết, Calla đón 18 khách tư vấn trong một ngày. Khách chăm da mụn hơn 1 tháng chia sẻ cảm nhận thật.</p></div></a></div>
+  <a class="bl-all" href="blog/">Xem tất cả bài viết →</a>
+ </div>
+</section>
+<!--BLOG-END-->
 
 <section id="uu-dai">
  <div class="wrap">
